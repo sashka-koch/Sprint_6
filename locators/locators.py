@@ -38,7 +38,8 @@ class YaScooterOrderPageLocator:
     ADDRESS_INPUT = [By.XPATH, ".//input[contains(@placeholder,'Адрес')]"]
     INCORRECT_ADDRESS_MESSAGE = [By.XPATH, ".//input[contains(@placeholder,'Адрес')]/parent::div/div"]
     SUBWAY_FIELD = [By.XPATH, ".//input[contains(@placeholder,'метро')]"]  # /parent::div
-    INCORRECT_SUBWAY_MESSAGE = [By.XPATH, ".//input[contains(@placeholder,'метро')]/parent::div/parent::div/parent::div/div[@class!='select-search']"]
+    INCORRECT_SUBWAY_MESSAGE = [By.XPATH, ".//div[contains(@class, 'Error') and text()='Выберите станцию метро']"]
+
 
     @staticmethod
     def SUBWAY_HINT_BUTTON(subway_name: str):

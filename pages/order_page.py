@@ -25,5 +25,6 @@ class OrderPage(BasePage):
         self.click(YaScooterOrderPageLocator.ORDER_BUTTON)
         self.click(YaScooterOrderPageLocator.ACCEPT_ORDER_BUTTON)
 
+    @allure.step("Проверить, что заказ создан")
     def is_order_created(self):
         return self.find(YaScooterOrderPageLocator.ORDER_COMPLETED_INFO)

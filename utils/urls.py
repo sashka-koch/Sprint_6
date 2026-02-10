@@ -1,7 +1,10 @@
 class Urls:
-    DZEN_HOME_PAGE = 'dzen.ru'
-    YANDEX_HOME_PAGE = 'ya.ru'
-    YANDEX_CAPTCHA_PAGE = 'yandex.ru'
-    MAIN_PAGE = 'https://qa-scooter.praktikum-services.ru/'
-    ORDER_PAGE = 'https://qa-scooter.praktikum-services.ru/order'
-    ORDER_STATUS_PAGE = 'https://qa-scooter.praktikum-services.ru/track'
+    BASE_URL = "https://qa-scooter.praktikum-services.ru"
+
+    MAIN_PAGE = f"{BASE_URL}/"
+    ORDER_PAGE = f"{BASE_URL}/order"
+    ORDER_STATUS_PAGE = f"{BASE_URL}/track"
+
+    YANDEX_HOME_PAGE = "https://ya.ru"
+    YANDEX_CAPTCHA_PAGE = "https://yandex.ru"
+    DZEN_HOME_PAGE = "https://dzen.ru"

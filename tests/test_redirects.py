@@ -1,11 +1,11 @@
 import allure
-from utils.urls import Urls
-from locators.locators import BasePageLocator
 
 
 @allure.feature("Редиректы")
-def test_yandex_logo_redirect(driver, home_page):
-    home_page.click(BasePageLocator.YANDEX_SITE_BUTTON)
+class TestRedirects:
 
-    driver.switch_to.window(driver.window_handles[-1])
-    assert Urls.DZEN_HOME_PAGE in driver.current_url
+    def test_yandex_logo_redirect(self, home_page):
+        home_page.click_yandex_logo()
+        home_page.switch_to_new_window()
+
+        assert home_page.is_dzen_opened()
